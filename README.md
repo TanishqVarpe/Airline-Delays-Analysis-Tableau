@@ -86,7 +86,7 @@ The analysis covers a random **8% sample (465,526 flights)** of all 2015 domesti
 
 **Data quality check.** Only **13** sampled flights had an airport code that could not be matched to `airports.csv`. They stay in the airline and timing views and simply do not appear on the map.
 
-![Data source joins](screenshots/03-data-source-joins.png)
+![Data source joins](Screenshots/03-data-source-joins.png)
 
 ---
 
@@ -145,11 +145,11 @@ Flights in Sample = COUNT([Flight Number])
 
 ### 1. Airline Performance
 
-![Airline Performance dashboard](screenshots/01-airline-performance-dashboard.png)
+![Airline Performance dashboard](Screenshots/01-airline-performance-dashboard.png)
 
 ### 2. Airports & Timing
 
-![Airports and Timing dashboard](screenshots/02-airports-timing-dashboard.png)
+![Airports and Timing dashboard](Screenshots/02-airports-timing-dashboard.png)
 
 **Interactivity:** clicking an airline, airport or map point filters the other charts, tooltips show the exact rate and flight count, and buttons navigate between the dashboards.
 
