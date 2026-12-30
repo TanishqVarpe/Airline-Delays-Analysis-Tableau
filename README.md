@@ -221,6 +221,6 @@ airline-delays-analysis-tableau/
 ## Author
 
 **Your Name**
-[GitHub](https://github.com/your-username) · [LinkedIn](https://www.linkedin.com/in/your-profile)
+[GitHub](https://github.com/TanishqVarpe) · [LinkedIn](https://www.linkedin.com/in/tanishq-varpe/)
 
 *Built as part of a Business Intelligence course mini-project series.*
